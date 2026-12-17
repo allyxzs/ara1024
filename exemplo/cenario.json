@@ -1,0 +1,1 @@
+{"base":{"biomass":55,"industry":45,"inversion":true,"name":"Winter weekday, thermal inversion","rain_mm":0,"traffic":70,"wind_kmh":6},"intervention":{"biomass":22,"industry":45,"inversion":true,"name":"Same day: traffic -40%, biomass -60%","rain_mm":0,"traffic":42,"wind_kmh":6}}
