@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<rect width="900" height="460" fill="#050b16"/>
+<text x="64" y="36" font-family="system-ui,sans-serif" font-size="21" font-weight="700" fill="#e6f2ff">ARA 1024 — Air Quality Lab · PM2.5 over 24 h (µg/m³)</text>
+<line x1="64" y1="412.0" x2="876" y2="412.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="417.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">0</text>
+<line x1="64" y1="354.0" x2="876" y2="354.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="359.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">20</text>
+<line x1="64" y1="296.0" x2="876" y2="296.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="301.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">40</text>
+<line x1="64" y1="238.0" x2="876" y2="238.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="243.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">60</text>
+<line x1="64" y1="180.0" x2="876" y2="180.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="185.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">80</text>
+<line x1="64" y1="122.0" x2="876" y2="122.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="127.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">100</text>
+<line x1="64" y1="64.0" x2="876" y2="64.0" stroke="rgba(143,179,217,.25)"/>
+<text x="18" y="69.0" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">120</text>
+<text x="54.0" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">0h</text>
+<text x="195.2" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">4h</text>
+<text x="336.4" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">8h</text>
+<text x="477.7" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">12h</text>
+<text x="618.9" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">16h</text>
+<text x="760.1" y="444" font-family="system-ui,sans-serif" font-size="14" fill="#8fb3d9">20h</text>
+<line x1="64" y1="309.3" x2="876" y2="309.3" stroke="#fbbf24" stroke-dasharray="8 7"/>
+<text x="72" y="301.3" font-family="system-ui,sans-serif" font-size="14" fill="#fbbf24">35.4 µg/m³</text>
+<path d="M64.0,331.1 L99.3,331.1 L134.6,331.1 L169.9,330.8 L205.2,329.9 L240.5,324.7 L275.8,266.1 L311.1,218.9 L346.4,187.5 L381.7,217.1 L417.0,287.0 L452.3,294.3 L487.7,291.1 L523.0,304.4 L558.3,305.6 L593.6,305.3 L628.9,293.7 L664.2,267.9 L699.5,250.8 L734.8,277.7 L770.1,303.5 L805.4,282.7 L840.7,312.5 L876.0,321.2 L876.0,412.0 L64.0,412.0 Z" fill="rgba(56,189,248,.20)"/>
+<path d="M64.0,310.5 L99.3,310.5 L134.6,310.5 L169.9,309.9 L205.2,307.6 L240.5,296.9 L275.8,221.2 L311.1,140.3 L346.4,90.1 L381.7,142.3 L417.0,250.2 L452.3,263.2 L487.7,257.7 L523.0,274.5 L558.3,276.3 L593.6,276.0 L628.9,256.0 L664.2,211.3 L699.5,180.0 L734.8,211.0 L770.1,250.5 L805.4,221.2 L840.7,265.0 L876.0,286.1" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M64.0,331.1 L99.3,331.1 L134.6,331.1 L169.9,330.8 L205.2,329.9 L240.5,324.7 L275.8,266.1 L311.1,218.9 L346.4,187.5 L381.7,217.1 L417.0,287.0 L452.3,294.3 L487.7,291.1 L523.0,304.4 L558.3,305.6 L593.6,305.3 L628.9,293.7 L664.2,267.9 L699.5,250.8 L734.8,277.7 L770.1,303.5 L805.4,282.7 L840.7,312.5 L876.0,321.2" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="346.4" cy="187.5" r="6" fill="#ffffff" stroke="#38bdf8" stroke-width="3"/>
+<text x="64" y="444" font-family="system-ui,sans-serif" font-size="15" fill="#f59e0b">— base: mean 57.0 µg/m³ · AQI 152</text>
+<text x="430" y="444" font-family="system-ui,sans-serif" font-size="15" fill="#38bdf8">— intervention: mean 42.0 µg/m³ · AQI 117 (-26.3%)</text>
+</svg>
